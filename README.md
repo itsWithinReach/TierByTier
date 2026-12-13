@@ -14,6 +14,7 @@ The latest version of Tier by Tool is available under the [Releases](../../relea
 
 Download the ZIP file, extract its contents, and follow the included instructions to get started.
 
+For any questions, please reference the FAQ page.
 
 ## About the Project
 
